@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>MinimalClass — Classroom Prototype</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Example: Orbitron for headings, Inter for body -->
+    <script defer src="index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="header">
+      <div class="menu-items">
+        <image class="logo" src="assets/images/my logo.png" alt="Logo" />
+        <div class="nav-links">
+          <a class="links" href="#home">Home</a>
+          <a class="links" href="#about me">About</a>
+          <a class="links" href="#projects">Projects</a>
+          <a class="links" href="#contacts">Contacts</a>
+        </div>
+      </div>
+    </div>
+
+    <section id="home" class="section-containers">
+      <div class="Hero-Text">
+        <div class="txt-container">
+          <h1>Hello, I'm <span class="text-bg"></span></h1>
+        </div>
+
+        <div class="txt-container">
+          <h2>
+            I' am a
+            <h2 class="txt-role">Web Developer</h2>
+          </h2>
+        </div>
+
+        <button class="buttons">Hire me</button>
+      </div>
+      <div class="profile-section">
+        <img class="my-photo" src="assets/images/my-pro-photo.png" />
+      </div>
+    </section>
+    <section id="about me" class="section-containers">
+      <div class="sub-section">
+        <div class="about-sec-div">
+          <span
+            style="
+              display: flex;
+              width: 80%;
+              padding: 10px;
+              align-items: left;
+              font-weight: normal;
+              font-size: clamp(1.5rem, 2.5vw, 2rem);
+            "
+            >About Me</span
+          >
+          <div class="about-text">
+            <p>
+              I am a passionate web developer with a knack for creating
+              user-friendly and visually appealing websites. With a strong
+              foundation in HTML, CSS, and JavaScript, I strive to deliver
+              high-quality web solutions that meet client needs and exceed
+              expectations.
+            </p>
+          </div>
+        </div>
+        <div class="about-sec-div">
+          <div class="about-pic-card">
+            <span class="header_text">BS Information Technology Student</span>
+            <span class="sub_text"
+              >Specialize in Website and Mobile Application development.</span
+            >
+            <div
+              style="
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 70%;
+              "
+            >
+              <img
+                class="about-my-photo"
+                src="assets/images/my-photo-original.jpg  "
+              />
+            </div>
+          </div>
+        </div>
+        <div class="about-sec-div">
+          <span class="header_text" style="padding-top: 20px; font-weight: bold"
+            >Tech Experience</span
+          >
+
+          <div class="passion-text">
+            <icon class="icon_panel"><img src="assets/images/html.png" /></icon>
+            <span>HTML</span>
+          </div>
+          <div class="passion-text">
+            <icon class="icon_panel"
+              ><img src="assets/images/css-3.png"
+            /></icon>
+            <span>CSS</span>
+          </div>
+
+          <div class="passion-text">
+            <icon class="icon_panel"><img src="assets/images/js.png " /></icon>
+            <span>Javascript</span>
+          </div>
+          <div class="passion-text">
+            <icon class="icon_panel"
+              ><img src="assets/images/php (1).png"
+            /></icon>
+            <span>PHP</span>
+          </div>
+          <div class="passion-text">
+            <icon class="icon_panel"
+              ><img src="assets/images/python.png"
+            /></icon>
+            <span>Python</span>
+          </div>
+          <div class="passion-text">
+            <icon class="icon_panel"
+              ><img src="assets/images/mysql-database.png"
+            /></icon>
+            <span>MySql</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="section-containers">
+      <div id="project-section" class="sub-section">
+        <h1
+          style="
+            display: flex;
+            width: 100%;
+            padding: 15px;
+            justify-content: left;
+            align-items: center;
+            padding-left: 35px;
+            font-weight: normal;
+          "
+        >
+          <img
+            class="icon_panel"
+            src="assets/images/code.png"
+            style="width: 45px; height: 45px; padding: 5px"
+          />
+
+          <span style="padding-left: 20px">My Projects</span>
+        </h1>
+        <div id="UCS" class="project">
+          <div class="project-image"><img src="assets/images/UC-SS.png" /></div>
+          <div class="project-description">
+            <span
+              class="header_text"
+              style="
+                display: flex;
+                justify-content: left;
+                font-weight: 500;
+                font-size: clamp(25px, 2vw, 30px);
+              "
+              >University Clinic System
+            </span>
+            <p style="font-size: clamp(12px, 1.5vw, 15px); font-weight: 400">
+              A web-based system for LSPU LBC University Clinic that securely
+              manages patient profiles, streamlines medical records, improves
+              staff accessibility, and reduces paperwork for more efficient
+              healthcare services.
+            </p>
+            <div class="features">
+              <span>Manage Patients</span>
+              <span>Create Backup data</span>
+              <span>Online Med-Exam</span>
+              <span>Manage Account</span>
+            </div>
+            <div>
+              <buttons class="view-btn" style="width: 150px">See Video</buttons>
+            </div>
+          </div>
+        </div>
+        <div class="project">
+          <div class="project-image">
+            <img src="assets/images/PMS-SS.png" />
+          </div>
+          <div class="project-description">
+            <span
+              class="header_text"
+              style="
+                display: flex;
+                justify-content: left;
+                font-weight: 500;
+                font-size: clamp(25px, 2vw, 30px);
+              "
+              >Product Management System
+            </span>
+            <p style="font-size: clamp(12px, 1.5vw, 15px); font-weight: 400">
+              A desktop-based Product Management System built with Python GUI
+              that enables users to efficiently manage product inventory. It
+              supports CRUD operations (Create, Read, Update, Delete), provides
+              an intuitive interface for easy navigation, and helps streamline
+              inventory tracking for small businesses or personal use.
+            </p>
+            <div class="features">
+              <span>Manage Product</span>
+              <span>Manage Staffs</span>
+              <span>Role Base</span>
+              <span>Analyze Products</span>
+              <span>Python GUI</span>
+            </div>
+            <buttons class="view-btn2" style="width: 150px">See Video</buttons>
+          </div>
+        </div>
+        <div class="project">
+          <div class="project-image">
+            <img src="assets/images/HBS-SS.png" />
+          </div>
+          <div class="project-description">
+            <span
+              class="header_text"
+              style="
+                display: flex;
+                justify-content: left;
+                font-weight: 500;
+                font-size: clamp(25px, 2vw, 30px);
+              "
+              >Hotel Booking System
+            </span>
+            <p style="font-size: clamp(12px, 1.5vw, 15px); font-weight: 400">
+              A Hotel Booking System designed to simplify room reservations and
+              customer management. The system allows users to book, update, and
+              cancel reservations, while enabling hotel staff to manage room
+              availability, customer records, and booking history through a
+              user-friendly interface.
+            </p>
+            <div class="features">
+              <span>Check in</span>
+              <span>Payment</span>
+              <span>View history</span>
+              <span>View rooms</span>
+              <span>C# Form</span>
+            </div>
+            <buttons class="view-btn3" style="width: 150px">See Video</buttons>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contacts" class="section-containers">
+      <div class="contact-sub-section">
+        <div class="contact-sec" style="height: 40%">
+          <div class="header-contact">
+            <h1 style="font-family: 'Poppins', sans-serif">Let's</h1>
+            <h1 class="special">Connect</h1>
+            <h1 style="font-family: 'Poppins', sans-serif">there</h1>
+          </div>
+          <div class="contact-btn">
+            <button class="contact-buttons">Contact Me</button>
+          </div>
+        </div>
+        <div class="contact-sec">
+          <div id="left-side-contact" class="sub-contact-sec">
+            <div class="contact-logo">
+              <img
+                src="assets/images/JM_LOGO.png  "
+                style="height: 40px; width: 50px; margin-right: 15px"
+              />
+              <h3>Michael</h3>
+            </div>
+            <div>
+              <p style="font-size: clamp(12px, 1.5vw, 15px); font-weight: 400">
+                I'm open to discussing new projects, creative ideas, or
+                opportunities to be part of your visions. Feel free to reach out
+                to me using the contact information below.
+              </p>
+            </div>
+            <div class="media">
+              <a href="https://web.facebook.com/jaymichael.castillo.522">
+                <icon class="icon_panel"
+                  ><img src="assets/images/facebook-app-symbol.png" /></icon
+              ></a>
+              <a href="">
+                <icon class="icon_panel"
+                  ><img src="assets/images/linkedin-big-logo.png" /></icon
+              ></a>
+              <a href="">
+                <icon class="icon_panel"
+                  ><img src="assets/images/twitter.png" /></icon
+              ></a>
+              <a href="">
+                <icon class="icon_panel"
+                  ><img src="assets/images/instagram.png" /></icon
+              ></a>
+              <a href="">
+                <icon class="icon_panel"
+                  ><img src="assets/images/youtube.png" /></icon
+              ></a>
+            </div>
+          </div>
+          <div style="gap: 30px" class="sub-contact-sec">
+            <h3>Contacts</h3>
+            <div class="contact-info">
+              <icon
+                ><img
+                  src="assets/images/phone.png"
+                  style="width: 30px; height: 30px; margin-right: 10px"
+              /></icon>
+              <p>+63 938 553 9839</p>
+            </div>
+            <div class="contact-info">
+              <icon
+                ><img
+                  src="assets/images/email.png"
+                  style="width: 30px; height: 25px; margin-right: 15px"
+              /></icon>
+              <p>jaymichaelcastillo18@gmail.com</p>
+            </div>
+            <div class="contact-info">
+              <icon
+                ><img
+                  src="assets/images/location.png"
+                  style="width: 30px; height: 40px; margin-right: 13px"
+              /></icon>
+              <p>Timugan, Los Banos, Laguna</p>
+            </div>
+          </div>
+        </div>
+        <div
+          style="
+            display: flex;
+            flex-direction: row;
+            margin-top: 45px;
+            justify-content: space-between;
+          "
+          class="sub-contact-sec"
+        >
+          <div
+            style="
+              display: flex;
+              flex-direction: row;
+              justify-content: space-between;
+            "
+          >
+            <img
+              src="assets/images/copyright.png"
+              style="width: 30px; height: 30px; margin-right: 15px"
+            />
+            <p style="padding-top: 5px; font-size: clamp(8px, 1vw, 12px)">
+              JM 2025. All rights reserved.
+            </p>
+          </div>
+          <div>
+            <p style="padding-top: 5px; font-size: clamp(8px, 1vw, 12px)">
+              Designed by Jay Michael
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
