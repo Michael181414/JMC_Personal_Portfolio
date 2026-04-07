@@ -53,3 +53,31 @@ function highlightNav() {
 window.addEventListener("scroll", highlightNav);
 
 highlightNav();
+
+// PWA install prompt handling
+let deferredPrompt;
+
+window.addEventListener("beforeinstallprompt", (e) => {
+  e.preventDefault(); // Prevent Chrome from showing the default prompt
+  deferredPrompt = e;
+  console.log("PWA install ready");
+  // Optional: show your own install button if you want
+  const installBtn = document.querySelector("#install-btn");
+  if (installBtn) installBtn.style.display = "block";
+});
+
+document.querySelector("#install-btn")?.addEventListener("click", () => {
+  if (deferredPrompt) {
+    deferredPrompt.prompt(); // Show Chrome install prompt
+    deferredPrompt.userChoice.then((choiceResult) => {
+      console.log(choiceResult.outcome); // accepted or dismissed
+      deferredPrompt = null;
+    });
+  }
+});
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker
+    .register("service-worker.js")
+    .then(() => console.log("Service Worker Registered"))
+    .catch((err) => console.log(err));
+}

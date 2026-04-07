@@ -1,22 +1,25 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>MinimalClass — Classroom Prototype</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/style.css" />
     <!-- Example: Orbitron for headings, Inter for body -->
-    <script defer src="index.js"></script>
+
     <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
+    <link rel="manifest" href="./manifest.json" />
+    <script defer src="js/index.js"></script>
   </head>
+
   <body>
     <div class="header">
       <div class="menu-items">
-        <image class="logo" src="assets/images/my logo.png" alt="Logo" />
+        <img class="logo" src="images/my logo.png" />
         <div class="nav-links">
           <a class="links" href="#home">Home</a>
           <a class="links" href="#about me">About</a>
@@ -33,16 +36,13 @@
         </div>
 
         <div class="txt-container">
-          <h2>
-            I' am a
-            <h2 class="txt-role">Web Developer</h2>
-          </h2>
+          <h2>I am a <span class="txt-role">Web Developer</span></h2>
         </div>
 
         <button class="buttons">Hire me</button>
       </div>
       <div class="profile-section">
-        <img class="my-photo" src="assets/images/my-pro-photo.png" />
+        <img class="my-photo" src="images/my-pro-photo.png" />
       </div>
     </section>
     <section id="about me" class="section-containers">
@@ -83,10 +83,7 @@
                 height: 70%;
               "
             >
-              <img
-                class="about-my-photo"
-                src="assets/images/my-photo-original.jpg  "
-              />
+              <img class="about-my-photo" src="images/my-photo-original.jpg" />
             </div>
           </div>
         </div>
@@ -96,35 +93,29 @@
           >
 
           <div class="passion-text">
-            <icon class="icon_panel"><img src="assets/images/html.png" /></icon>
+            <icon class="icon_panel"><img src="images/html.png" /></icon>
             <span>HTML</span>
           </div>
           <div class="passion-text">
-            <icon class="icon_panel"
-              ><img src="assets/images/css-3.png"
-            /></icon>
+            <icon class="icon_panel"><img src="images/css-3.png" /></icon>
             <span>CSS</span>
           </div>
 
           <div class="passion-text">
-            <icon class="icon_panel"><img src="assets/images/js.png " /></icon>
+            <icon class="icon_panel"><img src="images/js.png " /></icon>
             <span>Javascript</span>
           </div>
           <div class="passion-text">
-            <icon class="icon_panel"
-              ><img src="assets/images/php (1).png"
-            /></icon>
+            <icon class="icon_panel"><img src="images/php (1).png" /></icon>
             <span>PHP</span>
           </div>
           <div class="passion-text">
-            <icon class="icon_panel"
-              ><img src="assets/images/python.png"
-            /></icon>
+            <icon class="icon_panel"><img src="images/python.png" /></icon>
             <span>Python</span>
           </div>
           <div class="passion-text">
             <icon class="icon_panel"
-              ><img src="assets/images/mysql-database.png"
+              ><img src="images/mysql-database.png"
             /></icon>
             <span>MySql</span>
           </div>
@@ -146,14 +137,14 @@
         >
           <img
             class="icon_panel"
-            src="assets/images/code.png"
+            src="images/code.png"
             style="width: 45px; height: 45px; padding: 5px"
           />
 
           <span style="padding-left: 20px">My Projects</span>
         </h1>
         <div id="UCS" class="project">
-          <div class="project-image"><img src="assets/images/UC-SS.png" /></div>
+          <div class="project-image"><img src="images/UC-SS.png" /></div>
           <div class="project-description">
             <span
               class="header_text"
@@ -178,13 +169,13 @@
               <span>Manage Account</span>
             </div>
             <div>
-              <buttons class="view-btn" style="width: 150px">See Video</buttons>
+              <button class="view-btn" style="width: 150px">See Video</button>
             </div>
           </div>
         </div>
         <div class="project">
           <div class="project-image">
-            <img src="assets/images/PMS-SS.png" />
+            <img src="images/PMS-SS.png" />
           </div>
           <div class="project-description">
             <span
@@ -211,12 +202,12 @@
               <span>Analyze Products</span>
               <span>Python GUI</span>
             </div>
-            <buttons class="view-btn2" style="width: 150px">See Video</buttons>
+            <button class="view-btn2" style="width: 150px">See Video</button>
           </div>
         </div>
         <div class="project">
           <div class="project-image">
-            <img src="assets/images/HBS-SS.png" />
+            <img src="images/HBS-SS.png" />
           </div>
           <div class="project-description">
             <span
@@ -243,7 +234,7 @@
               <span>View rooms</span>
               <span>C# Form</span>
             </div>
-            <buttons class="view-btn3" style="width: 150px">See Video</buttons>
+            <button class="view-btn3" style="width: 150px">See Video</button>
           </div>
         </div>
       </div>
@@ -252,9 +243,9 @@
       <div class="contact-sub-section">
         <div class="contact-sec" style="height: 40%">
           <div class="header-contact">
-            <h1 style="font-family: 'Poppins', sans-serif">Let's</h1>
+            <h1 style="font-family: &quot;Poppins&quot;, sans-serif">Let's</h1>
             <h1 class="special">Connect</h1>
-            <h1 style="font-family: 'Poppins', sans-serif">there</h1>
+            <h1 style="font-family: &quot;Poppins&quot;, sans-serif">there</h1>
           </div>
           <div class="contact-btn">
             <button class="contact-buttons">Contact Me</button>
@@ -264,7 +255,7 @@
           <div id="left-side-contact" class="sub-contact-sec">
             <div class="contact-logo">
               <img
-                src="assets/images/JM_LOGO.png  "
+                src="images/JM_LOGO.png  "
                 style="height: 40px; width: 50px; margin-right: 15px"
               />
               <h3>Michael</h3>
@@ -279,23 +270,21 @@
             <div class="media">
               <a href="https://web.facebook.com/jaymichael.castillo.522">
                 <icon class="icon_panel"
-                  ><img src="assets/images/facebook-app-symbol.png" /></icon
+                  ><img src="images/facebook-app-symbol.png" /></icon
               ></a>
               <a href="">
                 <icon class="icon_panel"
-                  ><img src="assets/images/linkedin-big-logo.png" /></icon
+                  ><img src="images/linkedin-big-logo.png" /></icon
+              ></a>
+              <a href="">
+                <icon class="icon_panel"><img src="images/twitter.png" /></icon
               ></a>
               <a href="">
                 <icon class="icon_panel"
-                  ><img src="assets/images/twitter.png" /></icon
+                  ><img src="images/instagram.png" /></icon
               ></a>
               <a href="">
-                <icon class="icon_panel"
-                  ><img src="assets/images/instagram.png" /></icon
-              ></a>
-              <a href="">
-                <icon class="icon_panel"
-                  ><img src="assets/images/youtube.png" /></icon
+                <icon class="icon_panel"><img src="mages/youtube.png" /></icon
               ></a>
             </div>
           </div>
@@ -304,7 +293,7 @@
             <div class="contact-info">
               <icon
                 ><img
-                  src="assets/images/phone.png"
+                  src="images/phone.png"
                   style="width: 30px; height: 30px; margin-right: 10px"
               /></icon>
               <p>+63 938 553 9839</p>
@@ -312,7 +301,7 @@
             <div class="contact-info">
               <icon
                 ><img
-                  src="assets/images/email.png"
+                  src="images/email.png"
                   style="width: 30px; height: 25px; margin-right: 15px"
               /></icon>
               <p>jaymichaelcastillo18@gmail.com</p>
@@ -320,7 +309,7 @@
             <div class="contact-info">
               <icon
                 ><img
-                  src="assets/images/location.png"
+                  src="images/location.png"
                   style="width: 30px; height: 40px; margin-right: 13px"
               /></icon>
               <p>Timugan, Los Banos, Laguna</p>
@@ -344,7 +333,7 @@
             "
           >
             <img
-              src="assets/images/copyright.png"
+              src="images/copyright.png"
               style="width: 30px; height: 30px; margin-right: 15px"
             />
             <p style="padding-top: 5px; font-size: clamp(8px, 1vw, 12px)">
